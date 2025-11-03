@@ -1,0 +1,120 @@
+footer {
+    background-color: #FBFBFB;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px 80px;
+    border-bottom: 1px solid #ddd;
+    gap: 40px;
+}
+
+.feature img {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+.feature h3 {
+    margin: 5px 0;
+    color: #222;
+    font-size: 24px;
+}
+
+.feature p {
+    color: #666;
+    font-size: 18px;
+    margin-top: 6px;
+    max-width: 240px;
+}
+
+.newsletter h3 {
+    margin-bottom: 10px;
+}
+
+.subscribe {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.subscribe input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+}
+
+.subscribe button {
+    background-color: green;
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+
+
+}
+
+.paragraph {
+    color: #666;
+}
+
+.footermiddle {
+    background: linear-gradient(to right, #EDF6EF, #52C368);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+
+}
+
+.footerbottom {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px 80px;
+
+}
+
+.column h4 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.icons img {
+    margin-right: 8px;
+}
+
+.columnmedia {
+    font-size: 25px;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    gap: 365px;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    gap: 360px;
+
+}
+
+.footermiddle p {
+    font-size: 18px;
+}
+
+.adress {
+    display: flex;
+    gap: 15px;
+}
